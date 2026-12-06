@@ -1,5 +1,5 @@
-#MetodeNumerik
-#InterpolasiLagrange
+# MetodeNumerik
+# InterpolasiLagrange
 x <-c(1, 2, 4,5)
 y <-c(2, 5, 8,10)
 lagrange <-function(x,y,xp){
